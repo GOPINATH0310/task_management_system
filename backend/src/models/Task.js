@@ -18,6 +18,10 @@ const Task = sequelize.define('Task',
         status:{
             type: DataTypes.ENUM('OPEN','COMPLETE','CLOSE'),
             defaultValue: 'OPEN'
+        },
+        userId:{
+            type: DataTypes.INTEGER,
+            allowNull: false
         }
     }
 );

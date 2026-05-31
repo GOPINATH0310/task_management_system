@@ -25,8 +25,8 @@ const login = async (req,res) => {
 
         const token = jwt.sign(
             {
-                id = user.id,
-                role = user.role
+                id : user.id,
+                role : user.role
             },
             process.env.JWT_SECRET_KEY,
             {
